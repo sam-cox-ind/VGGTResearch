@@ -155,4 +155,4 @@ This project is focused on:
 
 ## License
 
-This project follows the same license as the original VGGT repository.
+License for the VGGT model is in the vggt folder
